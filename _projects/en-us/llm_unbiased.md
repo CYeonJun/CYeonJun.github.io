@@ -21,8 +21,6 @@ overview:
 glance:
   - label: Period
     value: Mar 2026 – Jun 2026 (final presentation on June 2)
-  - label: Team
-    value: "Individual research (advisor: Prof. Changhoon Oh)"
   - label: Stack
     value: Web interface, OpenAI API (GPT-5.4-nano), prompt design, survey analysis
 ---

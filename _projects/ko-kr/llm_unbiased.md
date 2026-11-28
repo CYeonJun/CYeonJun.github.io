@@ -21,8 +21,6 @@ overview:
 glance:
   - label: 기간
     value: 2026년 3월 – 6월 (6월 2일 최종 발표)
-  - label: 팀
-    value: "개인 연구 (지도: 오창훈 교수)"
   - label: 기술
     value: Web interface, OpenAI API (GPT-5.4-nano), Prompt design, Survey analysis
 ---
