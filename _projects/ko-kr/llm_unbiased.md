@@ -20,7 +20,7 @@ overview:
     value: "규범교정형은 **유용성 6.08 vs 5.42**, **인지 부하 2.08 vs 2.67**로 우세했습니다. 현실반영형은 **현실성 5.75 vs 5.17**로 우세했고 자유 선택 최종 선호에서 **6명 중 4명**이 선택했습니다. 공정성 판단과 실제 사용 의향이 갈리는 패턴을 확인했습니다."
 glance:
   - label: 기간
-    value: 2026년 3월 – 6월 (6월 2일 최종 발표)
+    value: 2026년 3월 – 6월
   - label: 기술
     value: Web interface, OpenAI API (GPT-5.4-nano), Prompt design, Survey analysis
 ---

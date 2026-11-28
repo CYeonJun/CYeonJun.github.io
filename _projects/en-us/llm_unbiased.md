@@ -20,7 +20,7 @@ overview:
     value: "Ideal-world responses led in **usefulness (6.08 vs. 5.42)** and **cognitive load (2.08 vs. 2.67)**. Real-world responses led in **realism (5.75 vs. 5.17)** and were the final free-choice pick for **4 of 6** participants. Perceived fairness and intended use diverged."
 glance:
   - label: Period
-    value: Mar 2026 – Jun 2026 (final presentation on June 2)
+    value: Mar 2026 – Jun 2026
   - label: Stack
     value: Web interface, OpenAI API (GPT-5.4-nano), prompt design, survey analysis
 ---
