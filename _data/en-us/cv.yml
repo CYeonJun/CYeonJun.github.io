@@ -5,6 +5,8 @@
       value: Yeonjun Choi
     - name: Email
       value: chlduswns99@gmail.com
+    - name: Research Interests
+      value: Multi-agent reasoning with LLMs, bias evaluation of LLMs, retrieval-augmented generation
     - name: Languages
       value: Korean (native), English
 
@@ -14,9 +16,25 @@
     - title: M.S. in Business AI & Big Data Analysis
       institution: Graduate School of Information, Yonsei University
       year: Feb 2027 (expected)
+      maindescription: "Advisor: Prof. Beakcheol Jang"
     - title: B.S. in Computer Software
       institution: The University of Suwon
       year: Feb 2025
+
+- title: Publications (* equal contribution)
+  type: nested_list
+  contents:
+    - title: International Conferences
+      items:
+        - "<strong>Yeonjun Choi</strong>*, Seyeon Jeong*, Jong Wook Kim, Beakcheol Jang. DuQUAD: A Dual-View Framework with Quality-Aware Evidence Pruning for Multi-Document Question Answering. <em>EMNLP 2026</em>."
+        - "Jonghyeon Choi, <strong>Yeonjun Choi</strong>, Hyun-chul Kim, Beakcheol Jang. “As Eastern Powers, I Will Veto.”: An Investigation of Nation-Level Bias of Large Language Models in International Relations. <em>AAAI 2026</em>."
+    - title: International Journals
+      items:
+        - "Jonghyeon Choi*, <strong>Yeonjun Choi</strong>*, Beakcheol Jang. Multi-Test Nation Bias Benchmarking of LLMs with Explicit Unbiased Baselines. <em>Transactions of the Association for Computational Linguistics (TACL)</em>, 2026."
+        - "Seyeon Jeong*, <strong>Yeonjun Choi</strong>*, Jong Wook Kim, Beakcheol Jang. Tool-MAD: A Multi-Agent Debate Framework for Fact Verification with Diverse Tool Augmentation and Adaptive Retrieval. <em>IEEE Access</em>, 2026."
+    - title: Domestic Journal (KCI)
+      items:
+        - "Dongkuk Kim*, <strong>Yeonjun Choi</strong>*, Beakcheol Jang. Time Series Forecasting Using RAG-based News Information and Large Language Models: A Case Study on COVID-19 Data. <em>Journal of Internet Computing and Services (JICS)</em>, 26(4), 2025."
 
 - title: Research Experience
   type: time_table
@@ -27,11 +45,60 @@
       description:
         - "Multi-agent reasoning: designed frameworks in which LLM agents use tools and external evidence, for fact verification (Tool-MAD) and multi-document question answering (DuQUAD)."
         - "Bias evaluation: built benchmarks that measure nation-level bias in LLMs against explicit unbiased baselines, using UN Security Council records (TACL, AAAI)."
+        - "Forecasting with external information: proposed a time series forecasting method that integrates retrieved and summarized news into LLM input (JICS)."
 
-- title: Publications (* equal contribution)
-  type: list
+- title: Projects
+  type: time_table
   contents:
-    - "<strong>Yeonjun Choi</strong>*, Seyeon Jeong*, Jong Wook Kim, Beakcheol Jang. DuQUAD: A Dual-View Framework with Quality-Aware Evidence Pruning for Multi-Document Question Answering. <em>Proceedings of EMNLP 2026</em>."
-    - "Jonghyeon Choi*, <strong>Yeonjun Choi</strong>*, Beakcheol Jang. Multi-Test Nation Bias Benchmarking of LLMs with Explicit Unbiased Baselines. <em>Transactions of the Association for Computational Linguistics (TACL)</em>, 2026."
-    - "Seyeon Jeong*, <strong>Yeonjun Choi</strong>*, Jong Wook Kim, Beakcheol Jang. Tool-MAD: A Multi-Agent Debate Framework for Fact Verification with Diverse Tool Augmentation and Adaptive Retrieval. <em>IEEE Access</em>, 2026."
-    - "Jonghyeon Choi, <strong>Yeonjun Choi</strong>, Hyun-chul Kim, Beakcheol Jang. “As Eastern Powers, I Will Veto.”: An Investigation of Nation-Level Bias of Large Language Models in International Relations. <em>Proceedings of AAAI 2026</em>."
+    - title: '<a href="/projects/physical_ai/">Voice- and Text-Controlled Quadruped Robot for Inspection</a>'
+      institution: Industry collaboration with Hyundai Rotem
+      year: Aug 2026 – Present
+      description:
+        - "Role: SLAM and autonomous navigation; main client contact"
+        - "Implemented the waypoint navigation pipeline in ROS 2, from mapping to arrival handling. 8/8 arrivals in waypoint navigation; localization initialization error 1 cm · 0.3°"
+    - title: '<a href="/projects/railway_db/">Open-Source Data Platform for Railway Control</a>'
+      institution: Industry collaboration with Hyundai Rotem
+      year: Mar 2026 – Aug 2026
+      description:
+        - "Role: Project lead; main client contact"
+        - "Validated replacing a commercial distributed database with TiDB + ClickHouse across the full data pipeline. Query P95 219.9 → 18.3 ms; 24.57M records in 12 h with no loss"
+    - title: '<a href="/projects/llm_unbiased/">User Preference and Trust Across LLM Unbiasedness Criteria</a>'
+      institution: Individual research, UX Research Methods
+      year: Mar 2026 – Jun 2026
+      description:
+        - "Built a web study interface that hid the unbiasedness criterion and ran a user study (6 participants). Found that perceived fairness and intended use diverge"
+    - title: '<a href="/projects/patent_translation/">LLM Patent Claim Translation</a>'
+      institution: Industry collaboration with Hyundai Rotem
+      year: Dec 2025 – Mar 2026
+      description:
+        - "Role: Project lead"
+        - "Verified 7 techniques under identical criteria with controls for data leakage and metric bias. Only RAG improved both metrics (SacreBLEU 35.4 → 37.9)"
+
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Teaching Assistant, Frontiers in AI
+      institution: Yonsei University (Prof. Beakcheol Jang)
+      year: Fall 2026
+      description:
+        - "Selected the paper list, led Q&A on student presentations, and evaluated final projects"
+    - title: Teaching Assistant, Database
+      institution: Yonsei University (Prof. Beakcheol Jang)
+      year: Fall 2025
+      description:
+        - "Led lab sessions, wrote and graded assignments and exams, and answered student questions"
+    - title: Teaching Assistant, Big Data Analysis Programming
+      institution: Yonsei University (Prof. Beakcheol Jang)
+      year: Spring 2025
+      description:
+        - "Led lab sessions, wrote and graded assignments and exams, and answered student questions"
+
+- title: Skills
+  type: map
+  contents:
+    - name: LLM & NLP
+      value: Python, OpenAI API, RAG, Prompt Engineering, Milvus
+    - name: Data
+      value: TiDB, ClickHouse, Kafka, PostgreSQL, MySQL, Docker
+    - name: Robotics
+      value: ROS 2, Nav2, SLAM, LiDAR

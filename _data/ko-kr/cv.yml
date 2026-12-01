@@ -5,6 +5,8 @@
       value: 최연준 (Yeonjun Choi)
     - name: 이메일
       value: chlduswns99@gmail.com
+    - name: 연구 관심사
+      value: LLM 멀티에이전트 추론, LLM 편향 평가, 검색 증강 생성(RAG)
     - name: 언어
       value: 한국어 (모국어), 영어
 
@@ -14,9 +16,25 @@
     - title: 비즈니스 AI·빅데이터분석 석사
       institution: 연세대학교 정보대학원
       year: 2027년 2월 (졸업 예정)
+      maindescription: "지도교수: 장백철 교수"
     - title: 컴퓨터SW학과 학사
       institution: 수원대학교
       year: 2025년 2월
+
+- title: 논문 (* 공동 1저자)
+  type: nested_list
+  contents:
+    - title: 국제 학술대회
+      items:
+        - "<strong>Yeonjun Choi</strong>*, Seyeon Jeong*, Jong Wook Kim, Beakcheol Jang. DuQUAD: A Dual-View Framework with Quality-Aware Evidence Pruning for Multi-Document Question Answering. <em>EMNLP 2026</em>."
+        - "Jonghyeon Choi, <strong>Yeonjun Choi</strong>, Hyun-chul Kim, Beakcheol Jang. “As Eastern Powers, I Will Veto.”: An Investigation of Nation-Level Bias of Large Language Models in International Relations. <em>AAAI 2026</em>."
+    - title: 국제 저널
+      items:
+        - "Jonghyeon Choi*, <strong>Yeonjun Choi</strong>*, Beakcheol Jang. Multi-Test Nation Bias Benchmarking of LLMs with Explicit Unbiased Baselines. <em>Transactions of the Association for Computational Linguistics (TACL)</em>, 2026."
+        - "Seyeon Jeong*, <strong>Yeonjun Choi</strong>*, Jong Wook Kim, Beakcheol Jang. Tool-MAD: A Multi-Agent Debate Framework for Fact Verification with Diverse Tool Augmentation and Adaptive Retrieval. <em>IEEE Access</em>, 2026."
+    - title: 국내 저널 (KCI)
+      items:
+        - "Dongkuk Kim*, <strong>Yeonjun Choi</strong>*, Beakcheol Jang. Time Series Forecasting Using RAG-based News Information and Large Language Models: A Case Study on COVID-19 Data (RAG 기반 뉴스 정보와 LLM을 활용한 시계열 예측: COVID-19 데이터를 중심으로). <em>한국인터넷정보학회논문지 (JICS)</em>, 26(4), 2025."
 
 - title: 연구 경력
   type: time_table
@@ -27,11 +45,60 @@
       description:
         - "멀티에이전트 추론: LLM 에이전트가 도구와 외부 근거를 활용하는 프레임워크를 설계해, 사실 검증(Tool-MAD)과 다중 문서 질의응답(DuQUAD)에 적용"
         - "편향 평가: 유엔 안전보장이사회 기록을 바탕으로, 명시적인 비편향 기준에 대비해 LLM의 국가 수준 편향을 측정하는 벤치마크 구축 (TACL, AAAI)"
+        - "외부 정보 기반 예측: 뉴스 검색·요약 결과를 LLM 입력에 통합한 시계열 예측 방법 제안 (JICS)"
 
-- title: 논문 (* 공동 1저자)
-  type: list
+- title: 프로젝트
+  type: time_table
   contents:
-    - "<strong>Yeonjun Choi</strong>*, Seyeon Jeong*, Jong Wook Kim, Beakcheol Jang. DuQUAD: A Dual-View Framework with Quality-Aware Evidence Pruning for Multi-Document Question Answering. <em>Proceedings of EMNLP 2026</em>."
-    - "Jonghyeon Choi*, <strong>Yeonjun Choi</strong>*, Beakcheol Jang. Multi-Test Nation Bias Benchmarking of LLMs with Explicit Unbiased Baselines. <em>Transactions of the Association for Computational Linguistics (TACL)</em>, 2026."
-    - "Seyeon Jeong*, <strong>Yeonjun Choi</strong>*, Jong Wook Kim, Beakcheol Jang. Tool-MAD: A Multi-Agent Debate Framework for Fact Verification with Diverse Tool Augmentation and Adaptive Retrieval. <em>IEEE Access</em>, 2026."
-    - "Jonghyeon Choi, <strong>Yeonjun Choi</strong>, Hyun-chul Kim, Beakcheol Jang. “As Eastern Powers, I Will Veto.”: An Investigation of Nation-Level Bias of Large Language Models in International Relations. <em>Proceedings of AAAI 2026</em>."
+    - title: '<a href="/ko-kr/projects/physical_ai/">4족 보행 로봇 기반 음성·텍스트 제어 점검 시스템</a>'
+      institution: 현대로템 산학협력
+      year: 2026년 8월 – 진행 중
+      description:
+        - "역할: SLAM·자율주행 담당, 고객사 주 연락 창구"
+        - "맵 작성부터 도착 처리까지 지점 주행 파이프라인을 ROS 2에 구현. 지점 주행 8회 전부 도착, 위치 초기화 오차 1 cm·0.3°"
+    - title: '<a href="/ko-kr/projects/railway_db/">철도 관제 시스템 오픈소스 데이터 플랫폼</a>'
+      institution: 현대로템 산학협력
+      year: 2026년 3월 – 8월
+      description:
+        - "역할: 프로젝트 리더(PL), 고객사 주 연락 창구"
+        - "상용 분산 DB의 TiDB + ClickHouse 대체 가능성을 전체 데이터 흐름 기준으로 검증. 조회 P95 219.9 → 18.3 ms, 12시간 2,457만 건 무손실 처리"
+    - title: '<a href="/ko-kr/projects/llm_unbiased/">LLM 비편향 기준에 따른 사용자 선호와 신뢰 인식 비교</a>'
+      institution: UX연구방법론 개인 연구
+      year: 2026년 3월 – 6월
+      description:
+        - "비편향 기준을 공개하지 않는 웹 실험 환경을 구현하고 사용자 연구(6명) 수행. 공정성 판단과 실제 사용 의향이 갈리는 패턴 확인"
+    - title: '<a href="/ko-kr/projects/patent_translation/">LLM 기반 특허 청구항 번역</a>'
+      institution: 현대로템 산학협력
+      year: 2025년 12월 – 2026년 3월
+      description:
+        - "역할: 프로젝트 리더(PL)"
+        - "7개 기법을 데이터 누수와 지표 편향을 통제한 동일 기준으로 검증. 검색 증강(RAG)만 두 지표 동시 개선 (SacreBLEU 35.4 → 37.9)"
+
+- title: 강의 조교 경력
+  type: time_table
+  contents:
+    - title: 차세대인공지능세미나
+      institution: 연세대학교 (장백철 교수)
+      year: 2026년 2학기
+      description:
+        - "논문 목록 선정, 발표 질의응답, 최종 프로젝트 평가"
+    - title: 데이터베이스
+      institution: 연세대학교 (장백철 교수)
+      year: 2025년 2학기
+      description:
+        - "실습 지도, 과제·시험 출제 및 채점, 질의응답"
+    - title: 빅데이터분석프로그래밍
+      institution: 연세대학교 (장백철 교수)
+      year: 2025년 1학기
+      description:
+        - "실습 지도, 과제·시험 출제 및 채점, 질의응답"
+
+- title: 기술 스택
+  type: map
+  contents:
+    - name: LLM·NLP
+      value: Python, OpenAI API, RAG, Prompt Engineering, Milvus
+    - name: 데이터
+      value: TiDB, ClickHouse, Kafka, PostgreSQL, MySQL, Docker
+    - name: 로보틱스
+      value: ROS 2, Nav2, SLAM, LiDAR
